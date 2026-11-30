@@ -14,7 +14,7 @@
 | Enrolment No. | Name | GitHub | Role |
 | :--- | :--- | :--- | :--- |
 | **S24CSEU2785** | Ansh Sharma | [@AnesthesiaProvider](https://github.com/AnesthesiaProvider) | Model & MLflow Lead |
-| **S24CSEU2799** | Amit Bhardwaj | | Data & DVC Lead |
+| **S24CSEU2799** | Amit Bhardwaj |[@am1tbdj](https://github.com/am1tbdj) | Data & DVC Lead |
 | **S24CSEU2769** | Rakesh Kumar | | Service & Docker Lead |
 | **S24CSEU2792** | Aditya Srivastava | | Ops, K8s & Monitoring Lead |
 
